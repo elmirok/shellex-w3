@@ -1,0 +1,22 @@
+{
+  "modeKey": "Ctrl+.",
+  "bindings": {
+    "closeFocused": "q",
+    "openIndexella": "d",
+    "openShell": "Enter",
+    "showHelp": "/",
+    "showConfig": "c",
+    "reloadConfig": "Shift+C",
+    "saveVault": "s",
+    "toggleFullscreen": "f",
+    "focusLeft": "h",
+    "focusDown": "j",
+    "focusUp": "k",
+    "focusRight": "l",
+    "moveLeft": "Shift+H",
+    "moveDown": "Shift+J",
+    "moveUp": "Shift+K",
+    "moveRight": "Shift+L"
+  },
+  "desktops": 4
+}

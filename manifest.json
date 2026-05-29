@@ -1,0 +1,20 @@
+{
+  "id": "system.w3.local",
+  "name": "W3",
+  "version": "1.0.0",
+  "author": "Shellex",
+  "description": "The default i3-inspired tiling window manager for Shellex OS.",
+  "repository": "https://github.com/elmirok/shellex-w3",
+  "type": "window-manager",
+  "entry": "README.md",
+  "runtime": "host",
+  "permissions": [
+    "wm:manage",
+    "desktop:hotkeys"
+  ],
+  "window": {
+    "width": 0,
+    "height": 0,
+    "resizable": false
+  }
+}

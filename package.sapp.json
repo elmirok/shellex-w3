@@ -1,0 +1,26 @@
+{
+  "manifest": {
+    "id": "system.w3.local",
+    "name": "W3",
+    "version": "1.0.0",
+    "author": "Shellex",
+    "description": "The default i3-inspired tiling window manager for Shellex OS.",
+    "repository": "https://github.com/elmirok/shellex-w3",
+    "type": "window-manager",
+    "entry": "README.md",
+    "runtime": "host",
+    "permissions": [
+      "wm:manage",
+      "desktop:hotkeys"
+    ],
+    "window": {
+      "width": 0,
+      "height": 0,
+      "resizable": false
+    }
+  },
+  "files": {
+    "README.md": "# W3\n\nW3 is Shellex OS' default host window manager app. It provides tiled windows, workspaces and a browser-safe leader-key mode.\n\nDefault mode key: `Ctrl+.`\n\nConfiguration lives at `/system/w3/config.json` inside the vault.\n",
+    "config.example.json": "{\n  \"modeKey\": \"Ctrl+.\",\n  \"bindings\": {\n    \"closeFocused\": \"q\",\n    \"openIndexella\": \"d\",\n    \"openShell\": \"Enter\",\n    \"showHelp\": \"/\",\n    \"showConfig\": \"c\",\n    \"reloadConfig\": \"Shift+C\",\n    \"saveVault\": \"s\",\n    \"toggleFullscreen\": \"f\",\n    \"focusLeft\": \"h\",\n    \"focusDown\": \"j\",\n    \"focusUp\": \"k\",\n    \"focusRight\": \"l\",\n    \"moveLeft\": \"Shift+H\",\n    \"moveDown\": \"Shift+J\",\n    \"moveUp\": \"Shift+K\",\n    \"moveRight\": \"Shift+L\"\n  },\n  \"desktops\": 4\n}"
+  }
+}

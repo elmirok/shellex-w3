@@ -2,7 +2,7 @@
   "manifest": {
     "id": "system.w3.local",
     "name": "W3",
-    "version": "1.0.0",
+    "version": "1.0.1",
     "author": "Shellex",
     "description": "The default i3-inspired tiling window manager for Shellex OS.",
     "repository": "https://github.com/elmirok/shellex-w3",
@@ -20,7 +20,7 @@
     }
   },
   "files": {
-    "README.md": "# W3\n\nW3 is Shellex OS' default host window manager app. It provides tiled windows, hotkeys and workspaces.\n\nRun `w3 help` in Shell for usage and hotkeys.\n\nConfiguration lives at `/system/w3/config.json` inside the vault.",
-    "config.example.json": "{\n  \"modeKey\": \"Ctrl+.\",\n  \"bindings\": {\n    \"closeFocused\": \"q\",\n    \"openIndexella\": \"d\",\n    \"openShell\": \"Enter\",\n    \"showHelp\": \"/\",\n    \"showConfig\": \"c\",\n    \"reloadConfig\": \"Shift+C\",\n    \"saveVault\": \"s\",\n    \"toggleFullscreen\": \"f\",\n    \"focusLeft\": \"h\",\n    \"focusDown\": \"j\",\n    \"focusUp\": \"k\",\n    \"focusRight\": \"l\",\n    \"moveLeft\": \"Shift+H\",\n    \"moveDown\": \"Shift+J\",\n    \"moveUp\": \"Shift+K\",\n    \"moveRight\": \"Shift+L\"\n  },\n  \"desktops\": 4\n}"
+    "README.md": "# W3\n\nW3 is Shellex OS' default host window manager app. It provides tiled windows, hotkeys and workspaces.\n\nRun `w3 help` in Shell for usage and hotkeys.\n\nConfiguration lives at `/system/w3/config.json` inside the vault.\n\n## Shellex package\n\n- App id: `system.w3.local`\n- Version: `1.0.1`\n- Runtime: `host`\n- Type: `window-manager`\n",
+    "config.example.json": "{\n  \"modeKey\": \"Ctrl+.\",\n  \"bindings\": {\n    \"closeFocused\": \"q\",\n    \"openIndexella\": \"d\",\n    \"openShell\": \"Enter\",\n    \"showHelp\": \"/\",\n    \"showConfig\": \"c\",\n    \"reloadConfig\": \"Shift+C\",\n    \"saveVault\": \"s\",\n    \"toggleFullscreen\": \"f\",\n    \"focusLeft\": \"h\",\n    \"focusDown\": \"j\",\n    \"focusUp\": \"k\",\n    \"focusRight\": \"l\",\n    \"moveLeft\": \"Shift+H\",\n    \"moveDown\": \"Shift+J\",\n    \"moveUp\": \"Shift+K\",\n    \"moveRight\": \"Shift+L\"\n  },\n  \"desktops\": 4\n}\n"
   }
 }

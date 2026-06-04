@@ -9,6 +9,6 @@ Configuration lives at `/system/w3/config.json` inside the vault.
 ## Shellex package
 
 - App id: `system.w3.local`
-- Version: `1.0.0`
+- Version: `1.0.1`
 - Runtime: `host`
 - Type: `window-manager`
